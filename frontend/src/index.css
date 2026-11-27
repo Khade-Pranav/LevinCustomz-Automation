@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Hide browser native password reveal/clear buttons to avoid duplicate eye icons */
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}

@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Internal company documentation
+/documentation/
+
+# Database scripts and seed accounts
+/backend/scratch/
+/backend/seed.js
+/backend/utils/seed.js
+
+# User data and payment assets
+/frontend/src/data/users.js
+/frontend/src/assets/gp qr image.png
+
+# Trained model artifacts
+/ai-service/*.pkl
